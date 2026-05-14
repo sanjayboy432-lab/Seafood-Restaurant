@@ -1,0 +1,481 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<style>
+*{
+  font-family:'Times New Roman', Times, serif;
+}
+  /* navbar */
+nav{
+  height: 80px;
+  font-size:large;
+  background-color:rgb(132, 208, 239);
+}
+
+.navbar-nav{
+  margin-left: auto;
+}
+
+.nav-link{
+    margin:15px; 
+    color: black;
+}
+
+
+.navbar-nav .nav-link:hover {
+    color: black !important;
+}
+
+/* header */
+.one{
+  font-style: unset;
+  text-decoration: none;
+  color: black;
+  
+}
+/* img */
+.img{background-image: url("{% static 'image/seafood1.jpg' %}");}
+.img1{background-image: url("{% static 'image/seafood2.jpg' %}");}
+.img2{background-image: url("{% static 'image/seafood10.jpg' %}");}
+.img3{background-image: url("{% static 'image/seafood11.jpg' %}");}
+
+/* product */
+.product{
+  transition: transform 0.3s ease;
+  height: 350px;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.product:hover{
+  transform: scale(1.1);
+  box-shadow: 0px 15px 30px rgb(59, 53, 53);
+}
+
+.collection{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 35px;
+  padding: 20px;
+}
+body{
+  background-color: rgb(191, 219, 230);;
+}
+/* reserve */
+.table{
+  color:black;
+}
+.reserve{
+  margin-left: 1000px;
+}
+/* Form */
+.form{
+  margin-left: 1000px;
+  font-style: unset;
+}
+
+select{
+  border-color: black;
+  font-size: large;
+  height: 40px;
+  width: 300px;
+  background-color: rgb(191, 219, 230);;
+}
+input{
+  border-color: black;
+  font-size: large;
+  height: 40px;
+  width: 300px;
+  background-color: rgb(191, 219, 230); ;
+  
+}
+.date{
+  background-color: rgb(191, 219, 230);;
+}
+#one{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 40px;
+}
+
+.form{
+  margin:0;
+  margin-right: 300px;
+}
+
+.hello{
+  margin-right: 300px;
+  height:800px;
+  width: 800px;
+}
+.table{
+  text-align: center;
+}
+
+.Always{
+  text-align: left;
+  margin-left: 50px;
+}
+
+.carousel{
+    margin: 100px auto;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    gap: 1em;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 10s infinite linear;
+}
+.card{
+    flex: 0 0 500px;
+    height: 500px;
+    border-radius: 1em;
+    background-size: cover;
+    background-position: center;
+    background-color: transparent !important;
+}
+
+@keyframes spin{
+    from { transform: translateX(0); }
+    to   { transform: translateX(-20%); }
+}
+
+.food1{background-image: url("{% static 'image/seafood12.jpg' %}");}
+.food2{background-image: url("{% static 'image/seafood13.jpg' %}");}
+.food3{background-image: url("{% static 'image/seafood3.jpg' %}");}
+.food4{background-image: url("{% static 'image/seafood4.jpg' %}");}
+.food5{background-image: url("{% static 'image/seafood6.jpg' %}");}
+.food6{background-image: url("{% static 'image/seafood2.jpg' %}");}
+
+.food1,.food2,.food3,.food4,.food5,.food6{
+  background-size: cover;
+  background-position: center;
+}
+/* footer */
+.restaurant-footer{
+  background-color:rgb(132, 208, 239);
+  color: #000;
+}
+
+.footer-title{
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-links{
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li{
+  margin-bottom: 8px;
+}
+
+.footer-links a{
+  text-decoration: none;
+  color: #000;
+}
+
+.footer-links a:hover{
+  text-decoration: underline;
+}
+
+.restaurant-footer hr{
+  border-top: 1px solid #000;
+}
+.local{
+  margin-left: 50px;
+}
+.kani{
+    margin: 100px auto;
+    width: 100%;
+    display: flex;
+    gap: 1em;
+    height:800px;
+}
+
+
+.kanika{
+    display: flex;
+    gap: 2em;
+}
+.cards{
+    background-size: cover;
+    background-position: center;
+}
+.food7{
+    flex: 0 0 250px;
+    margin-left: 20px;
+    height: 400px;
+    background-image: url("{% static 'image/history2.jpg' %}");
+    border-style: none;
+}
+.food8{
+    flex: 0 0 300px;
+    height: 800px;
+    background-image: url("{% static 'image/history1.jpg' %}");
+    border-style: none;
+}
+.food9{
+    margin-top: 400px;
+    flex: 0 0 250px;
+    height:400px ;
+    align-items: end;
+    background-image: url("{% static 'image/history3.jpg' %}");
+    border-style: none;
+}
+.history{
+    margin-left: 50px;
+    margin-top: 100px;
+    width: 100%;
+}
+.hidden {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 3s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+
+
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const elements = document.querySelectorAll('.hidden');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  elements.forEach(el => observer.observe(el));
+
+});
+</script>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg  sticky-top">
+  <div class="container-fluid">
+    <h1 class="navbar-brand display-4" href="#">Sea Food</h1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active " aria-current="page" href="{% url 'base' %}">Home</a>
+        <a class="nav-link " href="{% url 'about' %}">About</a>
+        <a class="nav-link "  href="{% url 'menu' %}">Menu</a>
+        <a class="nav-link "  href="#one">Reservation</a>
+        <a class="nav-link "  href="#footer">Contact</a>
+      </div>
+    </div>
+  </div> 
+</nav>
+{% block content %}
+<section class=" py-5 text-center">
+  <div>
+    <h1 class="display-1" >Ocean  to Table</h1>
+    <h3><a class="one" href="{% url 'menu' %}">See Our Menu  </a></h3>
+  </div>
+</section>
+<br>
+<br>
+<div class="collection">
+  <div class="product img"> </div>
+  <div class="product img1"> </div>
+  <div class="product img2"> </div>
+  <div class="product img3"> </div>
+</div>
+<br>
+<br>
+<br>
+<!-- form -->
+ <div id="one">
+  <div>
+    <img class="hello" src="{% static 'image/image5.jpg' %}">
+  </div>
+
+<div class="form">
+  <form method="POST" action="{% url 'base' %}">
+  {% csrf_token %}
+    <h1 class=" table display-2">Reserve a Table</h1>
+    <br>
+    <br>
+    <label class="display-6 ">Party size</label>
+    <br>
+    <br>
+    <select name="Party_size">
+      <option value="1">1 guests</option>
+      <option value="2">2 guests</option>
+      <option value="3">3 guests</option>
+      <option value="4">4 guests</option>
+      <option value="5">5 guests</option>
+      <option value="6">6 guests</option>
+    </select>
+    <br>
+    <br>
+    <label class="display-6">Date</label>
+    <br>
+    <br>
+    <input type="date" class="date" name="Date">
+    <br>
+    <br>
+    <label class="display-6">Time</label>
+    <br>
+    <br>
+    <select name="Time">
+        <option value="10:30">10:30 AM</option>
+        <option value="10:45">10:45 AM</option>
+        <option value="11:00">11:00 AM</option>
+        <option value="11:15">11:15 AM</option>
+        <option value="11:30">11:30 AM</option>
+        <option value="11:45">11:45 AM</option>
+        <option value="12:00">12:00 PM</option>
+        <option value="12:15">12:15 PM</option>
+        <option value="12:30">12:30 PM</option>
+        <option value="12:45">12:45 PM</option>
+        <option value="13:00">1:00 PM</option>
+        <option value="13:15">1:15 PM</option>
+        <option value="13:30">1:30 PM</option>
+        <option value="13:45">1:45 PM</option>
+    </select>
+<br>
+<br>
+<input type="submit"  value="Find a Table" >
+<br>
+  </form>
+<br>
+<br>
+</div>
+</div>
+<br>
+<br>
+<div class="Always">
+<h3 class="display-2">Our Menu <br>Completely Based on<br> Seasonal Catch</h3>
+<br>
+<h3 class="display-6">At Always Fresh Food, we believe that great taste starts with freshness. 
+    Every ingredient is carefully selected, hygienically handled, and prepared daily to ensure the highest quality and flavor. 
+    From farm-fresh vegetables to handpicked seafood and premium spices, 
+    we serve food that is healthy, delicious, and made with care.</h1>
+    <br>
+</div>
+<div class="carousel">
+    <div class="group">
+        <div class="card food1"></div>
+        <div class="card food2"></div>
+        <div class="card food3"></div>
+        <div class="card food4"></div>
+        <div class="card food5"></div>
+        <div class="card food6"></div>
+</div>
+    <div aria-hidden class="group">
+    <div class="card food1"></div>
+    <div class="card food2"></div>
+    <div class="card food3"></div>
+    <div class="card food4"></div>
+    <div class="card food5"></div>
+    <div class="card food6"></div>
+
+</div>
+</div>
+<div class="local">
+<h1 class="display-2">Local & <br>Sustainable <br>Fishing </h1>
+<br>
+<h3 class="display-6"> Whe are providing high-quality seafood through<br> responsible harvesting practices.<br> We partner with local fishing communities to ensure sustainability,<br> freshness, and environmental care,<br> preserving ocean ecosystems for future generations.</h3>
+</div>
+<br>
+</div>
+<div class="kani">
+    <div class="kanika">
+        <div class="cards food7 hidden"></div>
+        <div class="cards food8 hidden"></div>
+        <div class="cards food9 hidden"></div>
+        <div class="history">
+            <h1 class="display-2 hidden">our <br>history</h1>
+            <br>
+            <br>
+            <h3 class="display-6 hidden">Lorem ipsum dolor sit,amet consectetur adipisicing elit.<br>
+             Nemo, vitae ducimus laudantium voluptate consequuntur rerum molestias laborum,<br>
+              nihil ipsum perferendis impedit sit quas numquam<br>
+              veniam officia</h3>
+        </div>
+</div>
+</div>
+
+<!-- footer -->
+<footer class="restaurant-footer" id="footer">
+  <div class="container py-5">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-4">
+        <h3 class="footer-title">Always Fresh Food</h3>
+        <p>
+          Serving fresh, healthy, and delicious seafood every day.
+          From ocean to table, we promise quality and taste.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="{% url 'base' %}">Home</a></li>
+          <li><a href="{% url 'about' %}">About</a></li>
+          <li><a href="{% url 'menu' %}">Menu</a></li>
+          <li><a href="#one">Reservation</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">Contact Us</h4>
+        <p>📍 Ocean Street, Fresh City</p>
+        <p>📞 +91 9363174263</p>
+        <p>✉️ freshfood@email.com</p>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="text-center">
+      <p class="mb-0">
+        © 2026 Always Fresh Food. All Rights Reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+{% endblock %}
+
+
+
+
+</body>
+</html>
